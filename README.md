@@ -21,5 +21,7 @@ This project helped me practice loops conditional statements and applying conver
 
 This is an example of my program running: 
 
+![Weight Converter](weight-converter.png)
+
 
 
